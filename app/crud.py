@@ -4,6 +4,7 @@ from .models import User
 from .schemas import UserCreate, UserUpdate
 from .security import hash_password
 
+
 def create_user(db: Session, payload: UserCreate) -> User:
     user = User(
         full_name=payload.full_name,
